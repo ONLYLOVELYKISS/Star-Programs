@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "capturedAtChinaTime": "2026-12-12 23:14:56",
+  "source": "https://github.com/trending?since=daily",
+  "topN": 10,
+  "failureReason": "403 rate limit exceeded: https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "projects": []
+}
