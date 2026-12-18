@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "capturedAtChinaTime": "2026-12-18 14:05:47",
+  "source": "https://github.com/trending?since=daily",
+  "topN": 10,
+  "failureReason": "403 rate limit exceeded: https://api.github.com/repos/commaai/openpilot",
+  "projects": []
+}
