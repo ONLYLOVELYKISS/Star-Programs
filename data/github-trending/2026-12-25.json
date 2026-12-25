@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "capturedAtChinaTime": "2026-12-25 15:16:41",
+  "source": "https://github.com/trending?since=daily",
+  "topN": 10,
+  "failureReason": "403 rate limit exceeded: https://api.github.com/repos/NVIDIA/NOCA",
+  "projects": []
+}
